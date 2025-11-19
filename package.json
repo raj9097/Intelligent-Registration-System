@@ -1,0 +1,18 @@
+{
+  "name": "intelligent-registration-system",
+  "version": "1.0.0",
+  "description": "Intelligent Registration System with Cypress Automation",
+  "main": "script.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:ui": "cypress open",
+    "test:ui:run": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.6.0"
+  }
+}

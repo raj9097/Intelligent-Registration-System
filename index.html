@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Intelligent Registration Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Registration Form</h1>
+
+    <!-- Top error box -->
+    <div id="form-errors" class="alert alert-error hidden"></div>
+    <!-- Success box -->
+    <div id="form-success" class="alert alert-success hidden"></div>
+
+    <form id="registrationForm" novalidate>
+      <!-- First Name -->
+      <div class="form-group">
+        <label for="firstName">First Name<span class="required">*</span></label>
+        <input type="text" id="firstName" data-testid="first-name" />
+        <small class="error-message" id="firstNameError"></small>
+      </div>
+
+      <!-- Last Name -->
+      <div class="form-group">
+        <label for="lastName">Last Name<span class="required">*</span></label>
+        <input type="text" id="lastName" data-testid="last-name" />
+        <small class="error-message" id="lastNameError"></small>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email<span class="required">*</span></label>
+        <input type="email" id="email" data-testid="email" />
+        <small class="error-message" id="emailError"></small>
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="phone">Phone Number<span class="required">*</span></label>
+        <input type="tel" id="phone" placeholder="+91XXXXXXXXXX" data-testid="phone" />
+        <small class="error-message" id="phoneError"></small>
+      </div>
+
+      <!-- Age -->
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" id="age" data-testid="age" />
+        <small class="error-message" id="ageError"></small>
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group">
+        <label>Gender<span class="required">*</span></label>
+        <div class="checkbox-group" data-testid="gender-group">
+          <label><input type="radio" name="gender" value="male" /> Male</label>
+          <label><input type="radio" name="gender" value="female" /> Female</label>
+          <label><input type="radio" name="gender" value="other" /> Other</label>
+        </div>
+        <small class="error-message" id="genderError"></small>
+      </div>
+
+      <!-- Address -->
+      <div class="form-group">
+        <label for="address">Address</label>
+        <textarea id="address" rows="3" data-testid="address"></textarea>
+        <small class="error-message" id="addressError"></small>
+      </div>
+
+      <!-- Country / State / City -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="country">Country</label>
+          <select id="country" data-testid="country">
+            <option value="">Select Country</option>
+            <option value="india" data-code="+91">India (+91)</option>
+            <option value="usa" data-code="+1">USA (+1)</option>
+          </select>
+          <small class="error-message" id="countryError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="state">State</label>
+          <select id="state" data-testid="state">
+            <option value="">Select State</option>
+          </select>
+          <small class="error-message" id="stateError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="city">City</label>
+          <select id="city" data-testid="city">
+            <option value="">Select City</option>
+          </select>
+          <small class="error-message" id="cityError"></small>
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="password">Password<span class="required">*</span></label>
+        <input type="password" id="password" data-testid="password" />
+        <div class="password-strength" id="passwordStrength">
+          Strength: <span id="passwordStrengthText">N/A</span>
+        </div>
+        <small class="error-message" id="passwordError"></small>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password<span class="required">*</span></label>
+        <input type="password" id="confirmPassword" data-testid="confirm-password" />
+        <small class="error-message" id="confirmPasswordError"></small>
+      </div>
+
+      <!-- Terms -->
+      <div class="form-group">
+        <label class="terms">
+          <input type="checkbox" id="terms" data-testid="terms" />
+          I agree to the Terms & Conditions<span class="required">*</span>
+        </label>
+        <small class="error-message" id="termsError"></small>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" id="submitBtn" data-testid="submit-btn" disabled>
+        Register
+      </button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
